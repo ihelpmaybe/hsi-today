@@ -1,0 +1,9 @@
+{
+  "id": "hsi-today",
+  "name": "HSI Today",
+  "public": false,
+  "domain": null,
+  "faces": [],
+  "health_url": null,
+  "notes": "Local Vite desk (5178). Job peer of hedron.today — rebuild, not scrape. Distinct from HSI-watch. Publish Pages only after footer ask yes + push unlock."
+}
