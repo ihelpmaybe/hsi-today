@@ -1,9 +1,9 @@
 {
   "id": "hsi-today",
   "name": "HSI Today",
-  "public": false,
-  "domain": null,
-  "faces": [],
+  "public": true,
+  "domain": "ihelpmaybe.github.io",
+  "faces": ["https://ihelpmaybe.github.io/hsi-today/"],
   "health_url": null,
-  "notes": "Local Vite desk (5178). Job peer of hedron.today — rebuild, not scrape. Distinct from HSI-watch. Publish Pages only after footer ask yes + push unlock."
+  "notes": "Hub clone of hedron.today job — rebuild with viem, not scrape. Distinct from HSI Watch. Visit slug hsi-today."
 }
