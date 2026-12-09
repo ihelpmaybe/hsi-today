@@ -149,12 +149,12 @@ root.innerHTML = `
           <div id="board"></div>
         </section>
       </div>
-    </main>
 
-    <div class="foot">
-      Unofficial read-only tool. Distinct from HSI Watch. / focuses address · Ctrl+Enter loads. No bids / loans / wallet connect. Not financial advice.
-      <div style="margin-top:0.35rem"><a href="../bake-hex-today/">Bake HEX Today</a></div>
-    </div>
+      <div class="foot">
+        Unofficial read-only tool. Distinct from HSI Watch. / focuses address · Ctrl+Enter loads. No bids / loans / wallet connect. Not financial advice.
+        <div style="margin-top:0.35rem"><a href="../bake-hex-today/">Bake HEX Today</a></div>
+      </div>
+    </main>
   </div>
 `;
 
