@@ -98,12 +98,12 @@ root.innerHTML = `
 
     <main class="shell" id="view">
       <h1 style="margin:0 0 0.35rem;font-size:clamp(1.45rem,2.5vw,1.75rem);letter-spacing:-0.02em">HSI Today</h1>
-      <p class="lede">Read-only HSIs and Hedron liquidation auctions. Live = wall-clock bid window (on-chain active never clears). Quiet markets may show only ended auctions near high-water. No wallet connect, no bids. HDRN / ICOSA / WAATSA charts stay on <a href="https://hedron.today" target="_blank" rel="noopener">hedron.today</a> — this face is the auction / HSI bag board.</p>
+      <p class="lede">Read-only HSIs and Hedron liquidation auctions. Live = wall-clock bid window (on-chain active never clears). Quiet markets may show only ended auctions near high-water. No wallet connect, no bids. HDRN / ICOSA / WAATSA charts stay on <a class="lede-link" href="https://hedron.today" target="_blank" rel="noopener">hedron.today</a> — this face is the auction / HSI bag board.</p>
 
       <div class="tabs" role="tablist" aria-label="Boards">
-        <button class="tab" type="button" data-tab="watching" aria-selected="${saved.tab === "watching"}">Watching <kbd>1</kbd></button>
-        <button class="tab" type="button" data-tab="auctions" aria-selected="${saved.tab === "auctions"}">Auctions <kbd>2</kbd></button>
-        <button class="tab" type="button" data-tab="hsis" aria-selected="${saved.tab === "hsis"}">HSIs <kbd>3</kbd></button>
+        <button class="tab" role="tab" type="button" data-tab="watching" aria-selected="${saved.tab === "watching"}">Watching <kbd>1</kbd></button>
+        <button class="tab" role="tab" type="button" data-tab="auctions" aria-selected="${saved.tab === "auctions"}">Auctions <kbd>2</kbd></button>
+        <button class="tab" role="tab" type="button" data-tab="hsis" aria-selected="${saved.tab === "hsis"}">HSIs <kbd>3</kbd></button>
       </div>
 
       <div class="layout">
@@ -151,10 +151,10 @@ root.innerHTML = `
       </div>
     </main>
 
-    <footer class="foot">
+    <div class="foot">
       Unofficial read-only tool. Distinct from HSI Watch. / focuses address · Ctrl+Enter loads. No bids / loans / wallet connect. Not financial advice.
       <div style="margin-top:0.35rem"><a href="../bake-hex-today/">Bake HEX Today</a></div>
-    </footer>
+    </div>
   </div>
 `;
 
